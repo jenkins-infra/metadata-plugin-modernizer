@@ -22,11 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-53-13.json",
   "path": "metadata-plugin-modernizer/postgresql-fingerprint-storage/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "8cd99d4a6f3be5daa2ca6a3bd3f2e8d60b5209ac"

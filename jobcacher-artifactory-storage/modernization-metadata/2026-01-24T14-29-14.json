@@ -22,12 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-29-14.json",
   "path": "metadata-plugin-modernizer/jobcacher-artifactory-storage/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "034f6634446238d083edfd8f8e20c4548e8dfefe"

@@ -22,12 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-50-32.json",
   "path": "metadata-plugin-modernizer/pipeline-lib-oras/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "ff10eaaf774db81f1e7cf767ddd83d585973f0bf"

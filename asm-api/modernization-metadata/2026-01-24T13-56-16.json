@@ -22,12 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T13-56-16.json",
   "path": "metadata-plugin-modernizer/asm-api/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "1fd017aefac7a8e961af9c624b669de7489d87ea"

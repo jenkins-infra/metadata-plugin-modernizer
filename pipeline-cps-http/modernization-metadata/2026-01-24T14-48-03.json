@@ -22,13 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-48-03.json",
   "path": "metadata-plugin-modernizer/pipeline-cps-http/modernization-metadata",
-  "checkRuns": {
-    "Incrementals": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "19eca4d3bbced1f8682437177ed6b6b5ef0b1526"

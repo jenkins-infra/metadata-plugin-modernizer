@@ -22,12 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-11-06.json",
   "path": "metadata-plugin-modernizer/database-mariadb/modernization-metadata",
-  "checkRuns": {
-    "Incrementals": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "43a9070a96d7421dcffbe9ead29e807b9235af93"

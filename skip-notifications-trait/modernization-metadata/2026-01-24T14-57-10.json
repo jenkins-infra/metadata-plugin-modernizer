@@ -22,12 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-57-10.json",
   "path": "metadata-plugin-modernizer/skip-notifications-trait/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "e84cfe64b4236bdf0c280b0a0a40c0194d38ccfd"
