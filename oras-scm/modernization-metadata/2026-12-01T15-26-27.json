@@ -1,0 +1,24 @@
+{
+  "pluginName": "oras-scm",
+  "pluginRepository": "https://github.com/jenkinsci/oras-scm-plugin.git",
+  "pluginVersion": "17.v0db_5d4998a_1d",
+  "jenkinsBaseline": "2.555",
+  "targetBaseline": "2.555",
+  "effectiveBaseline": "2.555",
+  "jenkinsVersion": "2.555.3",
+  "migrationName": "Use JSON API plugin instead of direct dependency",
+  "migrationDescription": "Use JSON API plugin instead of direct dependency",
+  "tags": [
+    "developer"
+  ],
+  "migrationId": "io.jenkins.tools.pluginmodernizer.UseJsonApiPlugin",
+  "migrationStatus": "success",
+  "pullRequestUrl": "https://github.com/jenkinsci/oras-scm-plugin/pull/17",
+  "pullRequestStatus": "open",
+  "dryRun": false,
+  "additions": 4,
+  "deletions": 0,
+  "changedFiles": 1,
+  "key": "2026-12-01T15-26-27.json",
+  "path": "metadata-plugin-modernizer/oras-scm/modernization-metadata"
+}
