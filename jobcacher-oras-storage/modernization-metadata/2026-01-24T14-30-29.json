@@ -22,13 +22,8 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-30-29.json",
   "path": "metadata-plugin-modernizer/jobcacher-oras-storage/modernization-metadata",
-  "checkRuns": {
-    "Incrementals": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "574eae9ffe893b893a6f6e34c8c0488b3402d8d1"
+  "defaultBranchLatestCommitSha": "4025a7798a40accd1a3fa4cd534a53cb88d9ef92"
 }

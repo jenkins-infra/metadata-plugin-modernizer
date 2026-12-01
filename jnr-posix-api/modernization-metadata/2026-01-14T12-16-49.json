@@ -22,24 +22,8 @@
   "changedFiles": 1,
   "key": "2026-01-14T12-16-49.json",
   "path": "metadata-plugin-modernizer/jnr-posix-api/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": "success",
-    "Jenkins Security Scan": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "Tests / windows-21 / Build (windows-21)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "b9f952391eb3565fbc88bafdc793166fa1c5cfb8"
+  "defaultBranchLatestCommitSha": "bcc6781d9b048913bf062091a14b498584fb85d7"
 }

@@ -22,13 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-09-39.json",
   "path": "metadata-plugin-modernizer/coverage-badges-extension/modernization-metadata",
-  "checkRuns": {
-    "Incrementals": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "ad67c25f00d8d4049c8971500faf9978812ada47"

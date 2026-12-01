@@ -22,12 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-06-37.json",
   "path": "metadata-plugin-modernizer/byte-buddy-api/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "c430acd4886be7748fb927f017b5b38ad9f8173b"

@@ -22,13 +22,7 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-08-05.json",
   "path": "metadata-plugin-modernizer/commons-math3-api/modernization-metadata",
-  "checkRuns": {
-    "Incrementals": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
   "defaultBranchLatestCommitSha": "c499e18ad1fb1745a482d22619673a9a6349f1d5"
