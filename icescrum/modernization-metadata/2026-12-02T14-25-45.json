@@ -1,0 +1,24 @@
+{
+  "pluginName": "icescrum",
+  "pluginRepository": "https://github.com/jenkinsci/icescrum-plugin.git",
+  "pluginVersion": "1.1.6",
+  "jenkinsBaseline": "",
+  "targetBaseline": "2.346",
+  "effectiveBaseline": "1.642",
+  "jenkinsVersion": "1.642.3",
+  "migrationName": "Upgrade to latest LTS core version supporting Java 8",
+  "migrationDescription": "Upgrade to latest LTS core version supporting Java 8.",
+  "tags": [
+    "developer"
+  ],
+  "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToLatestJava8CoreVersion",
+  "migrationStatus": "success",
+  "pullRequestUrl": "https://github.com/jenkinsci/icescrum-plugin/pull/4",
+  "pullRequestStatus": "open",
+  "dryRun": false,
+  "additions": 16,
+  "deletions": 11,
+  "changedFiles": 4,
+  "key": "2026-12-02T14-25-45.json",
+  "path": "metadata-plugin-modernizer/icescrum/modernization-metadata"
+}
