@@ -1,0 +1,25 @@
+{
+  "pluginName": "icescrum",
+  "pluginRepository": "https://github.com/jenkinsci/icescrum-plugin.git",
+  "pluginVersion": "1.1.6",
+  "jenkinsBaseline": "",
+  "targetBaseline": "1.642",
+  "effectiveBaseline": "1.642",
+  "jenkinsVersion": "1.642.3",
+  "migrationName": "Add CODEOWNERS file",
+  "migrationDescription": "Adds a CODEOWNERS file to a Jenkins plugin.",
+  "tags": [
+    "skip-verification",
+    "chore"
+  ],
+  "migrationId": "io.jenkins.tools.pluginmodernizer.AddCodeOwner",
+  "migrationStatus": "success",
+  "pullRequestUrl": "https://github.com/jenkinsci/icescrum-plugin/pull/5",
+  "pullRequestStatus": "open",
+  "dryRun": false,
+  "additions": 1,
+  "deletions": 0,
+  "changedFiles": 2,
+  "key": "2026-12-02T14-33-50.json",
+  "path": "metadata-plugin-modernizer/icescrum/modernization-metadata"
+}
