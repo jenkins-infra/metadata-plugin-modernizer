@@ -1,0 +1,25 @@
+{
+  "pluginName": "asm-api",
+  "pluginRepository": "https://github.com/jenkinsci/asm-api-plugin.git",
+  "pluginVersion": "9.11.1-226.vff833a_e4c58e",
+  "jenkinsBaseline": "2.492",
+  "targetBaseline": "2.492",
+  "effectiveBaseline": "2.492",
+  "jenkinsVersion": "2.492.3",
+  "migrationName": "Add CODEOWNERS file",
+  "migrationDescription": "Adds a CODEOWNERS file to a Jenkins plugin.",
+  "tags": [
+    "skip-verification",
+    "chore"
+  ],
+  "migrationId": "io.jenkins.tools.pluginmodernizer.AddCodeOwner",
+  "migrationStatus": "success",
+  "pullRequestUrl": "",
+  "pullRequestStatus": "",
+  "dryRun": false,
+  "additions": 0,
+  "deletions": 0,
+  "changedFiles": 0,
+  "key": "2026-12-03T16-00-25.json",
+  "path": "metadata-plugin-modernizer/asm-api/modernization-metadata"
+}
