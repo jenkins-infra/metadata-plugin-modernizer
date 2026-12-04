@@ -24,28 +24,10 @@
       "changedFiles": 6,
       "key": "2026-01-16T13-42-16.json",
       "path": "metadata-plugin-modernizer/nodelabelparameter/modernization-metadata",
-      "checkRuns": {
-        "CPD": "success",
-        "CheckStyle": "success",
-        "Code Coverage": "success",
-        "ESLint": "success",
-        "Incrementals": "success",
-        "Java Compiler": "success",
-        "JavaDoc": "success",
-        "Jenkins": "success",
-        "Jenkins Security Scan": "success",
-        "Maven": "success",
-        "Open Tasks Scanner": "success",
-        "PMD": "success",
-        "SpotBugs": "success",
-        "Tests / linux-25 / Build (linux-25)": "success",
-        "Tests / windows-21 / Build (windows-21)": "success",
-        "security-scan / scan": "success",
-        "triage": "success"
-      },
+      "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "master",
-      "defaultBranchLatestCommitSha": "e6f4d3c41af4a89d9a0fb216a91afe63539ff3ed",
+      "defaultBranchLatestCommitSha": "24495a4607ac625cb0fa7afc2fa30c69a54f3901",
       "timestamp": "2026-01-16T13-42-16"
     }
   ]

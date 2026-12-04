@@ -24,17 +24,7 @@
       "changedFiles": 24,
       "key": "2026-01-16T13-33-56.json",
       "path": "metadata-plugin-modernizer/kubernetes/modernization-metadata",
-      "checkRuns": {
-        "Code Coverage": "success",
-        "Incrementals": "success",
-        "Jenkins": "success",
-        "Jenkins Security Scan": "success",
-        "Tests / Tests / jdk25": "success",
-        "Tests / Tests / kind-1": "success",
-        "Tests / Tests / kind-2": "success",
-        "auto-merge-safe-deps / auto-merge": "success",
-        "security-scan / scan": "success"
-      },
+      "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "master",
       "defaultBranchLatestCommitSha": "c25b83890c3435e2a1a019b6ff00b2af56ea3e21",
