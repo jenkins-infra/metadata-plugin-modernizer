@@ -1,0 +1,24 @@
+{
+  "pluginName": "oras-parameters",
+  "pluginRepository": "https://github.com/jenkinsci/oras-parameters-plugin.git",
+  "pluginVersion": "50.v2e55a_84cdd0d",
+  "jenkinsBaseline": "2.541",
+  "targetBaseline": "2.568",
+  "effectiveBaseline": "2.541",
+  "jenkinsVersion": "2.541.3",
+  "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+  "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+  "tags": [
+    "developer"
+  ],
+  "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+  "migrationStatus": "success",
+  "pullRequestUrl": "https://github.com/jenkinsci/oras-parameters-plugin/pull/40",
+  "pullRequestStatus": "open",
+  "dryRun": false,
+  "additions": 2,
+  "deletions": 2,
+  "changedFiles": 1,
+  "key": "2026-12-04T08-21-55.json",
+  "path": "metadata-plugin-modernizer/oras-parameters/modernization-metadata"
+}
