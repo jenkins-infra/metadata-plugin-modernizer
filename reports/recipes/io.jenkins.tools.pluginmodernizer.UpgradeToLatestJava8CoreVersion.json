@@ -1,9 +1,14 @@
 {
   "recipeId": "io.jenkins.tools.pluginmodernizer.UpgradeToLatestJava8CoreVersion",
-  "totalApplications": 2,
-  "successCount": 2,
+  "totalApplications": 3,
+  "successCount": 3,
   "failureCount": 0,
   "plugins": [
+    {
+      "pluginName": "icescrum",
+      "status": "success",
+      "timestamp": "2026-12-02T14-25-45"
+    },
     {
       "pluginName": "kryptowire",
       "status": "success",

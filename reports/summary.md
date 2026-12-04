@@ -1,11 +1,11 @@
 
 # Jenkins Plugin Modernizer Report
-Generated on: 2026-12-01 14:51:56 UTC
+Generated on: 2026-12-04 00:09:42 UTC
 
 ## Overview
-- **Total Migrations**: 1461
+- **Total Migrations**: 1463
 - **Failed Migrations**: 596
-- **Success Rate**: 59.21%
+- **Success Rate**: 59.26%
 
 ## Failures by Recipe
 - io.jenkins.tools.pluginmodernizer.SetupJenkinsfile: 522 failures
@@ -260,10 +260,10 @@ Generated on: 2026-12-01 14:51:56 UTC
 
 | Status | Count | Percentage |
 |--------|-------|------------|
-| Total PRs | 694 | - |
-| Open PRs | 63 | 9.08% |
-| Closed PRs | 45 | 6.48% |
-| Merged PRs | 586 | 84.44% |
+| Total PRs | 696 | - |
+| Open PRs | 65 | 9.34% |
+| Closed PRs | 45 | 6.47% |
+| Merged PRs | 586 | 84.20% |
 
 
 *Note: No. of Migrations != No. of PRs. A migration applied may trigger force push on already opened PR.*
@@ -282,11 +282,12 @@ Generated on: 2026-12-01 14:51:56 UTC
 - **2026-05**: 18 success, 1 fail, 19 total
 - **2026-06**: 119 success, 5 fail, 124 total
 - **2026-10**: 1 success, 1 fail, 2 total
+- **2026-12**: 2 success, 0 fail, 2 total
 
 ## Tags
-- **skip-verification**: 795
-- **chore**: 795
+- **skip-verification**: 796
+- **chore**: 796
 - **dependencies**: 467
 - **migration**: 298
-- **developer**: 193
+- **developer**: 194
 - **testing**: 6
