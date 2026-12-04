@@ -1,8 +1,8 @@
 {
-  "generatedOn": "2026-12-01 14:51:56 UTC",
-  "totalMigrations": 1461,
+  "generatedOn": "2026-12-04 00:09:42 UTC",
+  "totalMigrations": 1463,
   "failedMigrations": 596,
-  "successRate": 59.21,
+  "successRate": 59.26,
   "failuresByRecipe": [
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.SetupJenkinsfile",
@@ -289,13 +289,13 @@
     "zentimestamp"
   ],
   "pullRequestStats": {
-    "total": 694,
-    "open": 63,
+    "total": 696,
+    "open": 65,
     "closed": 45,
     "merged": 586,
-    "openRate": 9.08,
-    "closedRate": 6.48,
-    "mergeRate": 84.44
+    "openRate": 9.34,
+    "closedRate": 6.47,
+    "mergeRate": 84.2
   },
   "timeline": [
     {
@@ -375,16 +375,22 @@
       "success": 1,
       "fail": 1,
       "total": 2
+    },
+    {
+      "month": "2026-12",
+      "success": 2,
+      "fail": 0,
+      "total": 2
     }
   ],
   "tags": [
     {
       "tag": "skip-verification",
-      "count": 795
+      "count": 796
     },
     {
       "tag": "chore",
-      "count": 795
+      "count": 796
     },
     {
       "tag": "dependencies",
@@ -396,7 +402,7 @@
     },
     {
       "tag": "developer",
-      "count": 193
+      "count": 194
     },
     {
       "tag": "testing",

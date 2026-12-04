@@ -1,9 +1,14 @@
 {
   "recipeId": "io.jenkins.tools.pluginmodernizer.AddCodeOwner",
-  "totalApplications": 13,
-  "successCount": 11,
+  "totalApplications": 14,
+  "successCount": 12,
   "failureCount": 1,
   "plugins": [
+    {
+      "pluginName": "icescrum",
+      "status": "success",
+      "timestamp": "2026-12-02T14-33-50"
+    },
     {
       "pluginName": "build-blocker-plugin",
       "status": "success",
