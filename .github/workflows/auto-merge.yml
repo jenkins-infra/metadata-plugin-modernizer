@@ -15,9 +15,14 @@ permissions:
 
 jobs:
   auto-merge:
+    # Fork PRs get a read-only token and would fail here; skip them cleanly.
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Enable GitHub Auto-Merge
-        run: gh pr merge ${{ github.event.pull_request.html_url }} --merge --auto --delete-branch
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: gh pr merge "$PR_URL" --merge --auto --delete-branch --match-head-commit "$HEAD_SHA"
