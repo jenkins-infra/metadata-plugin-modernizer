@@ -1,8 +1,12 @@
-# This workflow uses pull_request_target but doesn't checks out PR code from fork, therefore safe to use
+# Enables GitHub auto-merge on PRs once their required checks pass.
+# Uses `pull_request` (not `pull_request_target`): only same-repository branches
+# are auto-merged, and this avoids the default block on pull_request_target
+# in public repositories. The merge step is inlined rather than calling a
+# reusable workflow from another repository.
 name: Auto-Merge PR After Checks
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 
 permissions:
@@ -10,5 +14,15 @@ permissions:
   contents: write
 
 jobs:
-  call-auto-merge:
-    uses: jenkins-infra/plugin-modernizer-tool/.github/workflows/auto-merge.yml@main
+  auto-merge:
+    # Fork PRs get a read-only token and would fail here; skip them cleanly.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Enable GitHub Auto-Merge
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: gh pr merge "$PR_URL" --merge --auto --delete-branch --match-head-commit "$HEAD_SHA"
