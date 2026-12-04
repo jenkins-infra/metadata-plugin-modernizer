@@ -24,11 +24,7 @@
       "changedFiles": 1,
       "key": "2026-01-27T07-41-20.json",
       "path": "metadata-plugin-modernizer/filesystem-list-parameter-plugin/modernization-metadata",
-      "checkRuns": {
-        "Jenkins": null,
-        "Jenkins Security Scan": "success",
-        "security-scan / scan": "success"
-      },
+      "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
       "defaultBranchLatestCommitSha": "ffd75ba9c4b0ad3e45dfab493dfcacb8d2fea329",
@@ -56,11 +52,7 @@
       "changedFiles": 2,
       "key": "2026-01-16T14-49-47.json",
       "path": "metadata-plugin-modernizer/filesystem-list-parameter-plugin/modernization-metadata",
-      "checkRuns": {
-        "Jenkins": null,
-        "Jenkins Security Scan": "success",
-        "security-scan / scan": "success"
-      },
+      "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
       "defaultBranchLatestCommitSha": "ffd75ba9c4b0ad3e45dfab493dfcacb8d2fea329",
