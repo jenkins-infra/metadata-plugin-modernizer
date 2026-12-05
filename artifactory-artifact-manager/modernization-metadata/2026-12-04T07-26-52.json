@@ -20,5 +20,23 @@
   "deletions": 2,
   "changedFiles": 1,
   "key": "2026-12-04T07-26-52.json",
-  "path": "metadata-plugin-modernizer/artifactory-artifact-manager/modernization-metadata"
+  "path": "metadata-plugin-modernizer/artifactory-artifact-manager/modernization-metadata",
+  "checkRuns": {
+    "CPD": "success",
+    "CheckStyle": "success",
+    "ESLint": "success",
+    "Java Compiler": "success",
+    "JavaDoc": "success",
+    "Jenkins": "failure",
+    "Jenkins Security Scan": "success",
+    "Open Tasks Scanner": "success",
+    "PMD": "success",
+    "SpotBugs": "success",
+    "Tests / linux-25 / Build (linux-25)": "failure",
+    "Tests / windows-21 / Build (windows-21)": "success",
+    "security-scan / scan": "success"
+  },
+  "checkRunsSummary": "failure",
+  "defaultBranch": "main",
+  "defaultBranchLatestCommitSha": "1fd13c4d5243761ee48e7c6a63c233c5a4013662"
 }

@@ -21,5 +21,9 @@
   "deletions": 0,
   "changedFiles": 2,
   "key": "2026-12-02T14-33-50.json",
-  "path": "metadata-plugin-modernizer/icescrum/modernization-metadata"
+  "path": "metadata-plugin-modernizer/icescrum/modernization-metadata",
+  "checkRuns": {},
+  "checkRunsSummary": "success",
+  "defaultBranch": "master",
+  "defaultBranchLatestCommitSha": "3df1851f598e95dd31d5444d46bdc4c3bf947a9a"
 }
