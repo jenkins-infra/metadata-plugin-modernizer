@@ -1,8 +1,8 @@
 {
-  "generatedOn": "2026-12-04 00:09:42 UTC",
-  "totalMigrations": 1463,
-  "failedMigrations": 596,
-  "successRate": 59.26,
+  "generatedOn": "2026-12-05 06:33:31 UTC",
+  "totalMigrations": 1500,
+  "failedMigrations": 601,
+  "successRate": 59.93,
   "failuresByRecipe": [
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.SetupJenkinsfile",
@@ -14,7 +14,7 @@
     },
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
-      "failures": 21
+      "failures": 26
     },
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.MigrateCommonsLang2ToLang3AndCommonText",
@@ -121,6 +121,7 @@
     "custom-job-icon",
     "customized-build-message",
     "daily-quote",
+    "database-mariadb",
     "dependency-queue-plugin",
     "dingding-json-pusher",
     "disable-failed-job",
@@ -289,13 +290,13 @@
     "zentimestamp"
   ],
   "pullRequestStats": {
-    "total": 696,
-    "open": 65,
+    "total": 728,
+    "open": 97,
     "closed": 45,
     "merged": 586,
-    "openRate": 9.34,
-    "closedRate": 6.47,
-    "mergeRate": 84.2
+    "openRate": 13.32,
+    "closedRate": 6.18,
+    "mergeRate": 80.49
   },
   "timeline": [
     {
@@ -378,9 +379,9 @@
     },
     {
       "month": "2026-12",
-      "success": 2,
-      "fail": 0,
-      "total": 2
+      "success": 34,
+      "fail": 5,
+      "total": 39
     }
   ],
   "tags": [
@@ -402,7 +403,7 @@
     },
     {
       "tag": "developer",
-      "count": 194
+      "count": 231
     },
     {
       "tag": "testing",
