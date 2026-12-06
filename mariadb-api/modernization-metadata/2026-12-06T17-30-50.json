@@ -1,0 +1,25 @@
+{
+  "pluginName": "mariadb-api",
+  "pluginRepository": "https://github.com/jenkinsci/mariadb-api-plugin.git",
+  "pluginVersion": "4.0.0-212.v0c55d89d2c44",
+  "jenkinsBaseline": "2.492",
+  "targetBaseline": "2.492",
+  "effectiveBaseline": "2.492",
+  "jenkinsVersion": "2.492.3",
+  "migrationName": "Migrate to JUnit 5",
+  "migrationDescription": "Migrate tests to JUnit5.",
+  "tags": [
+    "testing",
+    "migration"
+  ],
+  "migrationId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
+  "migrationStatus": "success",
+  "pullRequestUrl": "https://github.com/jenkinsci/mariadb-api-plugin/pull/116",
+  "pullRequestStatus": "open",
+  "dryRun": false,
+  "additions": 1,
+  "deletions": 0,
+  "changedFiles": 1,
+  "key": "2026-12-06T17-30-50.json",
+  "path": "metadata-plugin-modernizer/mariadb-api/modernization-metadata"
+}
