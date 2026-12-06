@@ -1,0 +1,25 @@
+{
+  "pluginName": "jcaptcha-plugin",
+  "pluginRepository": "https://github.com/jenkinsci/jcaptcha-plugin.git",
+  "pluginVersion": "124.v3c115a_d0d494",
+  "jenkinsBaseline": "2.568",
+  "targetBaseline": "2.568",
+  "effectiveBaseline": "2.568",
+  "jenkinsVersion": "2.568.3",
+  "migrationName": "Migrate to JUnit 5",
+  "migrationDescription": "Migrate tests to JUnit5.",
+  "tags": [
+    "testing",
+    "migration"
+  ],
+  "migrationId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
+  "migrationStatus": "fail",
+  "pullRequestUrl": "",
+  "pullRequestStatus": "",
+  "dryRun": false,
+  "additions": 0,
+  "deletions": 0,
+  "changedFiles": 0,
+  "key": "2026-12-06T17-29-08.json",
+  "path": "metadata-plugin-modernizer/jcaptcha-plugin/modernization-metadata"
+}
