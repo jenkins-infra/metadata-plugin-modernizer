@@ -1,0 +1,25 @@
+{
+  "pluginName": "simple-priority-sorter",
+  "pluginRepository": "https://github.com/jenkinsci/simple-priority-sorter-plugin.git",
+  "pluginVersion": "66.vb_e5cdf30fe12",
+  "jenkinsBaseline": "2.568",
+  "targetBaseline": "2.568",
+  "effectiveBaseline": "2.568",
+  "jenkinsVersion": "2.568.3",
+  "migrationName": "Migrate to JUnit 5",
+  "migrationDescription": "Migrate tests to JUnit5.",
+  "tags": [
+    "testing",
+    "migration"
+  ],
+  "migrationId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
+  "migrationStatus": "success",
+  "pullRequestUrl": "https://github.com/jenkinsci/simple-priority-sorter-plugin/pull/54",
+  "pullRequestStatus": "open",
+  "dryRun": false,
+  "additions": 1,
+  "deletions": 1,
+  "changedFiles": 1,
+  "key": "2026-12-06T09-47-08.json",
+  "path": "metadata-plugin-modernizer/simple-priority-sorter/modernization-metadata"
+}
