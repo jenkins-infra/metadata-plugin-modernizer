@@ -1,0 +1,25 @@
+{
+  "pluginName": "mysql-api",
+  "pluginRepository": "https://github.com/jenkinsci/mysql-api-plugin.git",
+  "pluginVersion": "9.7.0-93.v116e5451fd05",
+  "jenkinsBaseline": "",
+  "targetBaseline": "2.479",
+  "effectiveBaseline": "2.479",
+  "jenkinsVersion": "2.479.3",
+  "migrationName": "Migrate to JUnit 5",
+  "migrationDescription": "Migrate tests to JUnit5.",
+  "tags": [
+    "testing",
+    "migration"
+  ],
+  "migrationId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
+  "migrationStatus": "success",
+  "pullRequestUrl": "https://github.com/jenkinsci/mysql-api-plugin/pull/58",
+  "pullRequestStatus": "open",
+  "dryRun": false,
+  "additions": 1,
+  "deletions": 0,
+  "changedFiles": 1,
+  "key": "2026-12-06T17-32-51.json",
+  "path": "metadata-plugin-modernizer/mysql-api/modernization-metadata"
+}
