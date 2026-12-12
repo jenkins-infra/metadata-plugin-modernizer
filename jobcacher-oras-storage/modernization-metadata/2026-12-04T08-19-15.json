@@ -14,11 +14,30 @@
   "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
   "migrationStatus": "success",
   "pullRequestUrl": "https://github.com/jenkinsci/jobcacher-oras-storage-plugin/pull/133",
-  "pullRequestStatus": "open",
+  "pullRequestStatus": "merged",
   "dryRun": false,
   "additions": 2,
   "deletions": 2,
   "changedFiles": 1,
   "key": "2026-12-04T08-19-15.json",
-  "path": "metadata-plugin-modernizer/jobcacher-oras-storage/modernization-metadata"
+  "path": "metadata-plugin-modernizer/jobcacher-oras-storage/modernization-metadata",
+  "checkRuns": {
+    "CPD": "success",
+    "CheckStyle": "success",
+    "Code Coverage": "success",
+    "ESLint": "success",
+    "Incrementals": "success",
+    "Java Compiler": "success",
+    "JavaDoc": "success",
+    "Jenkins": "success",
+    "Open Tasks Scanner": "success",
+    "PMD": "success",
+    "SpotBugs": "success",
+    "Tests / linux-21 / Build (linux-21)": "success",
+    "Tests / linux-25 / Build (linux-25)": "success",
+    "security-scan / scan": "failure"
+  },
+  "checkRunsSummary": "failure",
+  "defaultBranch": "main",
+  "defaultBranchLatestCommitSha": "3f8680f6a2d03b05a75963ad046ca81d3556b78d"
 }
