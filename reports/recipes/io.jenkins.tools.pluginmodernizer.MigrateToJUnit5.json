@@ -1,9 +1,29 @@
 {
   "recipeId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
-  "totalApplications": 6,
-  "successCount": 1,
-  "failureCount": 4,
+  "totalApplications": 10,
+  "successCount": 4,
+  "failureCount": 5,
   "plugins": [
+    {
+      "pluginName": "mysql-api",
+      "status": "success",
+      "timestamp": "2026-12-06T17-32-51"
+    },
+    {
+      "pluginName": "mariadb-api",
+      "status": "success",
+      "timestamp": "2026-12-06T17-30-50"
+    },
+    {
+      "pluginName": "jcaptcha-plugin",
+      "status": "fail",
+      "timestamp": "2026-12-06T17-29-08"
+    },
+    {
+      "pluginName": "simple-priority-sorter",
+      "status": "success",
+      "timestamp": "2026-12-06T09-47-08"
+    },
     {
       "pluginName": "pipeline-multibranch-defaults",
       "status": "fail",

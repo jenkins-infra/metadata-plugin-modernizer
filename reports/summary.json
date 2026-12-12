@@ -1,8 +1,8 @@
 {
-  "generatedOn": "2026-12-04 00:09:42 UTC",
-  "totalMigrations": 1463,
-  "failedMigrations": 596,
-  "successRate": 59.26,
+  "generatedOn": "2026-12-12 13:58:46 UTC",
+  "totalMigrations": 1504,
+  "failedMigrations": 602,
+  "successRate": 59.97,
   "failuresByRecipe": [
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.SetupJenkinsfile",
@@ -14,7 +14,7 @@
     },
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
-      "failures": 21
+      "failures": 26
     },
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.MigrateCommonsLang2ToLang3AndCommonText",
@@ -22,7 +22,7 @@
     },
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.MigrateToJUnit5",
-      "failures": 4
+      "failures": 5
     },
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.BanObsoleteDependencyOverrides",
@@ -121,6 +121,7 @@
     "custom-job-icon",
     "customized-build-message",
     "daily-quote",
+    "database-mariadb",
     "dependency-queue-plugin",
     "dingding-json-pusher",
     "disable-failed-job",
@@ -175,6 +176,7 @@
     "internetmeme",
     "ipmessenger-plugin",
     "itest",
+    "jcaptcha-plugin",
     "jenkins-flowdock-plugin",
     "jenkinswalldisplay",
     "jgiven",
@@ -289,13 +291,13 @@
     "zentimestamp"
   ],
   "pullRequestStats": {
-    "total": 696,
-    "open": 65,
+    "total": 731,
+    "open": 100,
     "closed": 45,
     "merged": 586,
-    "openRate": 9.34,
-    "closedRate": 6.47,
-    "mergeRate": 84.2
+    "openRate": 13.68,
+    "closedRate": 6.16,
+    "mergeRate": 80.16
   },
   "timeline": [
     {
@@ -378,9 +380,9 @@
     },
     {
       "month": "2026-12",
-      "success": 2,
-      "fail": 0,
-      "total": 2
+      "success": 37,
+      "fail": 6,
+      "total": 43
     }
   ],
   "tags": [
@@ -398,15 +400,15 @@
     },
     {
       "tag": "migration",
-      "count": 298
+      "count": 302
     },
     {
       "tag": "developer",
-      "count": 194
+      "count": 231
     },
     {
       "tag": "testing",
-      "count": 6
+      "count": 10
     }
   ]
 }
