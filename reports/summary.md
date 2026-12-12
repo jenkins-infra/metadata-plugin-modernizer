@@ -1,18 +1,18 @@
 
 # Jenkins Plugin Modernizer Report
-Generated on: 2026-12-04 00:09:42 UTC
+Generated on: 2026-12-12 13:58:46 UTC
 
 ## Overview
-- **Total Migrations**: 1463
-- **Failed Migrations**: 596
-- **Success Rate**: 59.26%
+- **Total Migrations**: 1504
+- **Failed Migrations**: 602
+- **Success Rate**: 59.97%
 
 ## Failures by Recipe
 - io.jenkins.tools.pluginmodernizer.SetupJenkinsfile: 522 failures
 - io.jenkins.tools.pluginmodernizer.UpgradeNextMajorParentVersion: 32 failures
-- io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion: 21 failures
+- io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion: 26 failures
 - io.jenkins.tools.pluginmodernizer.MigrateCommonsLang2ToLang3AndCommonText: 5 failures
-- io.jenkins.tools.pluginmodernizer.MigrateToJUnit5: 4 failures
+- io.jenkins.tools.pluginmodernizer.MigrateToJUnit5: 5 failures
 - io.jenkins.tools.pluginmodernizer.BanObsoleteDependencyOverrides: 3 failures
 - io.jenkins.tools.pluginmodernizer.RemoveOldJavaVersionForModernJenkins: 3 failures
 - io.jenkins.tools.pluginmodernizer.UpgradeToLatestJava11CoreVersion: 2 failures
@@ -89,6 +89,7 @@ Generated on: 2026-12-04 00:09:42 UTC
 - [custom-job-icon](../custom-job-icon/reports/failed_migrations.csv)
 - [customized-build-message](../customized-build-message/reports/failed_migrations.csv)
 - [daily-quote](../daily-quote/reports/failed_migrations.csv)
+- [database-mariadb](../database-mariadb/reports/failed_migrations.csv)
 - [dependency-queue-plugin](../dependency-queue-plugin/reports/failed_migrations.csv)
 - [dingding-json-pusher](../dingding-json-pusher/reports/failed_migrations.csv)
 - [disable-failed-job](../disable-failed-job/reports/failed_migrations.csv)
@@ -143,6 +144,7 @@ Generated on: 2026-12-04 00:09:42 UTC
 - [internetmeme](../internetmeme/reports/failed_migrations.csv)
 - [ipmessenger-plugin](../ipmessenger-plugin/reports/failed_migrations.csv)
 - [itest](../itest/reports/failed_migrations.csv)
+- [jcaptcha-plugin](../jcaptcha-plugin/reports/failed_migrations.csv)
 - [jenkins-flowdock-plugin](../jenkins-flowdock-plugin/reports/failed_migrations.csv)
 - [jenkinswalldisplay](../jenkinswalldisplay/reports/failed_migrations.csv)
 - [jgiven](../jgiven/reports/failed_migrations.csv)
@@ -260,10 +262,10 @@ Generated on: 2026-12-04 00:09:42 UTC
 
 | Status | Count | Percentage |
 |--------|-------|------------|
-| Total PRs | 696 | - |
-| Open PRs | 65 | 9.34% |
-| Closed PRs | 45 | 6.47% |
-| Merged PRs | 586 | 84.20% |
+| Total PRs | 731 | - |
+| Open PRs | 100 | 13.68% |
+| Closed PRs | 45 | 6.16% |
+| Merged PRs | 586 | 80.16% |
 
 
 *Note: No. of Migrations != No. of PRs. A migration applied may trigger force push on already opened PR.*
@@ -282,12 +284,12 @@ Generated on: 2026-12-04 00:09:42 UTC
 - **2026-05**: 18 success, 1 fail, 19 total
 - **2026-06**: 119 success, 5 fail, 124 total
 - **2026-10**: 1 success, 1 fail, 2 total
-- **2026-12**: 2 success, 0 fail, 2 total
+- **2026-12**: 37 success, 6 fail, 43 total
 
 ## Tags
 - **skip-verification**: 796
 - **chore**: 796
 - **dependencies**: 467
-- **migration**: 298
-- **developer**: 194
-- **testing**: 6
+- **migration**: 302
+- **developer**: 231
+- **testing**: 10
