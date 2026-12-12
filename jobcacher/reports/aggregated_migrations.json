@@ -3,6 +3,29 @@
   "pluginRepository": "https://github.com/jenkinsci/jobcacher-plugin.git",
   "migrations": [
     {
+      "pluginVersion": "847.v4db_09c58b_7b_3",
+      "jenkinsBaseline": "2.528",
+      "targetBaseline": "2.528",
+      "effectiveBaseline": "2.528",
+      "jenkinsVersion": "2.528.3",
+      "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+      "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+      "tags": [
+        "developer"
+      ],
+      "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+      "migrationStatus": "fail",
+      "pullRequestUrl": "",
+      "pullRequestStatus": "",
+      "dryRun": false,
+      "additions": 0,
+      "deletions": 0,
+      "changedFiles": 0,
+      "key": "2026-12-04T08-10-16.json",
+      "path": "metadata-plugin-modernizer/jobcacher/modernization-metadata",
+      "timestamp": "2026-12-04T08-10-16"
+    },
+    {
       "pluginVersion": "842.v74b_a_026267b_6",
       "jenkinsBaseline": "2.528",
       "targetBaseline": "2.528",
