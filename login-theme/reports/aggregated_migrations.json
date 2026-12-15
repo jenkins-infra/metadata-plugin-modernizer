@@ -3,6 +3,29 @@
   "pluginRepository": "https://github.com/jenkinsci/login-theme-plugin.git",
   "migrations": [
     {
+      "pluginVersion": "339.v8f0b_a_5695303",
+      "jenkinsBaseline": "2.541",
+      "targetBaseline": "2.568",
+      "effectiveBaseline": "2.574",
+      "jenkinsVersion": "2.574",
+      "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+      "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+      "tags": [
+        "developer"
+      ],
+      "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+      "migrationStatus": "success",
+      "pullRequestUrl": "https://github.com/jenkinsci/login-theme-plugin/pull/197",
+      "pullRequestStatus": "open",
+      "dryRun": false,
+      "additions": 3,
+      "deletions": 3,
+      "changedFiles": 1,
+      "key": "2026-12-04T08-26-48.json",
+      "path": "metadata-plugin-modernizer/login-theme/modernization-metadata",
+      "timestamp": "2026-12-04T08-26-48"
+    },
+    {
       "pluginVersion": "325.v94b_7548124cb_",
       "jenkinsBaseline": "2.541",
       "targetBaseline": "2.541",

@@ -1,0 +1,29 @@
+{
+  "pluginName": "oras-scm",
+  "pluginRepository": "https://github.com/jenkinsci/oras-scm-plugin.git",
+  "migrations": [
+    {
+      "pluginVersion": "17.v0db_5d4998a_1d",
+      "jenkinsBaseline": "2.555",
+      "targetBaseline": "2.568",
+      "effectiveBaseline": "2.555",
+      "jenkinsVersion": "2.555.3",
+      "migrationName": "Upgrade to the latest recommended core version and ensure the BOM matches the core version",
+      "migrationDescription": "Upgrade to the latest recommended core version and ensure the BOM matches the core version.",
+      "tags": [
+        "developer"
+      ],
+      "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
+      "migrationStatus": "success",
+      "pullRequestUrl": "https://github.com/jenkinsci/oras-scm-plugin/pull/18",
+      "pullRequestStatus": "open",
+      "dryRun": false,
+      "additions": 2,
+      "deletions": 2,
+      "changedFiles": 1,
+      "key": "2026-12-03T16-45-57.json",
+      "path": "metadata-plugin-modernizer/oras-scm/modernization-metadata",
+      "timestamp": "2026-12-03T16-45-57"
+    }
+  ]
+}
