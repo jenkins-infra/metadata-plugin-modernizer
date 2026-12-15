@@ -1,9 +1,194 @@
 {
   "recipeId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
-  "totalApplications": 187,
-  "successCount": 166,
-  "failureCount": 21,
+  "totalApplications": 224,
+  "successCount": 198,
+  "failureCount": 26,
   "plugins": [
+    {
+      "pluginName": "webhook-secret-credentials-provider",
+      "status": "success",
+      "timestamp": "2026-12-04T09-03-10"
+    },
+    {
+      "pluginName": "simple-priority-sorter",
+      "status": "success",
+      "timestamp": "2026-12-04T09-00-33"
+    },
+    {
+      "pluginName": "skip-notifications-trait",
+      "status": "success",
+      "timestamp": "2026-12-04T08-58-26"
+    },
+    {
+      "pluginName": "scm-filter-branch-pr",
+      "status": "success",
+      "timestamp": "2026-12-04T08-56-03"
+    },
+    {
+      "pluginName": "s3-jobcacher-storage",
+      "status": "success",
+      "timestamp": "2026-12-04T08-54-14"
+    },
+    {
+      "pluginName": "postgresql-fingerprint-storage",
+      "status": "fail",
+      "timestamp": "2026-12-04T08-50-52"
+    },
+    {
+      "pluginName": "pipeline-cps-oras",
+      "status": "success",
+      "timestamp": "2026-12-04T08-48-55"
+    },
+    {
+      "pluginName": "pipeline-lib-oras",
+      "status": "success",
+      "timestamp": "2026-12-04T08-46-39"
+    },
+    {
+      "pluginName": "pipeline-npm",
+      "status": "success",
+      "timestamp": "2026-12-04T08-43-36"
+    },
+    {
+      "pluginName": "pipeline-cps-http",
+      "status": "success",
+      "timestamp": "2026-12-04T08-41-15"
+    },
+    {
+      "pluginName": "parameter-separator",
+      "status": "success",
+      "timestamp": "2026-12-04T08-38-34"
+    },
+    {
+      "pluginName": "openshift-k8s-credentials",
+      "status": "success",
+      "timestamp": "2026-12-04T08-35-32"
+    },
+    {
+      "pluginName": "nunit",
+      "status": "success",
+      "timestamp": "2026-12-04T08-33-16"
+    },
+    {
+      "pluginName": "next-executions",
+      "status": "success",
+      "timestamp": "2026-12-04T08-29-40"
+    },
+    {
+      "pluginName": "login-theme",
+      "status": "success",
+      "timestamp": "2026-12-04T08-26-48"
+    },
+    {
+      "pluginName": "locale",
+      "status": "success",
+      "timestamp": "2026-12-04T08-24-26"
+    },
+    {
+      "pluginName": "oras-parameters",
+      "status": "success",
+      "timestamp": "2026-12-04T08-21-55"
+    },
+    {
+      "pluginName": "jobcacher-oras-storage",
+      "status": "success",
+      "timestamp": "2026-12-04T08-19-15"
+    },
+    {
+      "pluginName": "jobcacher-artifactory-storage",
+      "status": "success",
+      "timestamp": "2026-12-04T08-15-52"
+    },
+    {
+      "pluginName": "oras-artifact-manager",
+      "status": "success",
+      "timestamp": "2026-12-04T08-13-29"
+    },
+    {
+      "pluginName": "jobcacher",
+      "status": "fail",
+      "timestamp": "2026-12-04T08-10-16"
+    },
+    {
+      "pluginName": "jcaptcha-plugin",
+      "status": "success",
+      "timestamp": "2026-12-04T08-05-30"
+    },
+    {
+      "pluginName": "hidden-parameter",
+      "status": "success",
+      "timestamp": "2026-12-04T08-03-38"
+    },
+    {
+      "pluginName": "git-version-monitor",
+      "status": "success",
+      "timestamp": "2026-12-04T08-00-55"
+    },
+    {
+      "pluginName": "gitlab-kubernetes-credentials",
+      "status": "success",
+      "timestamp": "2026-12-04T07-58-22"
+    },
+    {
+      "pluginName": "flyway-runner",
+      "status": "fail",
+      "timestamp": "2026-12-04T07-55-50"
+    },
+    {
+      "pluginName": "file-operations",
+      "status": "success",
+      "timestamp": "2026-12-04T07-53-47"
+    },
+    {
+      "pluginName": "extended-read-permission",
+      "status": "success",
+      "timestamp": "2026-12-04T07-50-11"
+    },
+    {
+      "pluginName": "extra-tool-installers",
+      "status": "success",
+      "timestamp": "2026-12-04T07-48-17"
+    },
+    {
+      "pluginName": "extension-filter",
+      "status": "success",
+      "timestamp": "2026-12-04T07-45-49"
+    },
+    {
+      "pluginName": "exclusive-label-plugin",
+      "status": "success",
+      "timestamp": "2026-12-04T07-43-28"
+    },
+    {
+      "pluginName": "database-mariadb",
+      "status": "fail",
+      "timestamp": "2026-12-04T07-41-25"
+    },
+    {
+      "pluginName": "coverage-badges-extension",
+      "status": "success",
+      "timestamp": "2026-12-04T07-33-29"
+    },
+    {
+      "pluginName": "build-history-metrics-plugin",
+      "status": "success",
+      "timestamp": "2026-12-04T07-30-58"
+    },
+    {
+      "pluginName": "bitbucket-kubernetes-credentials",
+      "status": "fail",
+      "timestamp": "2026-12-04T07-28-43"
+    },
+    {
+      "pluginName": "artifactory-artifact-manager",
+      "status": "success",
+      "timestamp": "2026-12-04T07-26-52"
+    },
+    {
+      "pluginName": "oras-scm",
+      "status": "success",
+      "timestamp": "2026-12-03T16-45-57"
+    },
     {
       "pluginName": "junit-attachments",
       "status": "fail",
