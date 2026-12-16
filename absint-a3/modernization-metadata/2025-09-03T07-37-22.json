@@ -21,9 +21,7 @@
   "changedFiles": 1,
   "key": "2025-09-03T07-37-22.json",
   "path": "metadata-plugin-modernizer/absint-a3/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "master",
   "defaultBranchLatestCommitSha": "87b04253970c882ab050c089eca8c441ef18317b"
