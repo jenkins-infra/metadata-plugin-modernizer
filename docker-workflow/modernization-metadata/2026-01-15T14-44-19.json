@@ -22,26 +22,8 @@
   "changedFiles": 7,
   "key": "2026-01-15T14-44-19.json",
   "path": "metadata-plugin-modernizer/docker-workflow/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "Code Coverage": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": "success",
-    "Jenkins Security Scan": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-21 / Build (linux-21)": "success",
-    "Tests / windows-17 / Build (windows-17)": "success",
-    "auto-merge-safe-deps / auto-merge": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "master",
-  "defaultBranchLatestCommitSha": "59c79fac584ef80f35f424e34ab17ea609a62ef2"
+  "defaultBranchLatestCommitSha": "e0cb448ff71451ff6aa970dd3bdee048eca3272c"
 }
