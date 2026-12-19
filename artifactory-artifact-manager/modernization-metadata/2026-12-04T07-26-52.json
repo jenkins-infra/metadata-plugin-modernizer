@@ -14,7 +14,7 @@
   "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
   "migrationStatus": "success",
   "pullRequestUrl": "https://github.com/jenkinsci/artifactory-artifact-manager-plugin/pull/200",
-  "pullRequestStatus": "open",
+  "pullRequestStatus": "merged",
   "dryRun": false,
   "additions": 2,
   "deletions": 2,
@@ -27,16 +27,16 @@
     "ESLint": "success",
     "Java Compiler": "success",
     "JavaDoc": "success",
-    "Jenkins": "failure",
+    "Jenkins": "success",
     "Jenkins Security Scan": "success",
     "Open Tasks Scanner": "success",
     "PMD": "success",
     "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "failure",
+    "Tests / linux-25 / Build (linux-25)": "success",
     "Tests / windows-21 / Build (windows-21)": "success",
     "security-scan / scan": "success"
   },
-  "checkRunsSummary": "failure",
+  "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "1bec90aeafacecd93edcc1e40b746ba55eac1b12"
+  "defaultBranchLatestCommitSha": "f700de3ded9db23f1324a0959651f7eec7c6df99"
 }
