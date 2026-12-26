@@ -21,25 +21,8 @@
   "changedFiles": 1,
   "key": "2026-04-06T12-36-05.json",
   "path": "metadata-plugin-modernizer/artifactory-artifact-manager/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": "success",
-    "Jenkins Security Scan": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "Tests / windows-21 / Build (windows-21)": "success",
-    "auto-merge-safe-deps / auto-merge": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "1bec90aeafacecd93edcc1e40b746ba55eac1b12"
+  "defaultBranchLatestCommitSha": "f700de3ded9db23f1324a0959651f7eec7c6df99"
 }

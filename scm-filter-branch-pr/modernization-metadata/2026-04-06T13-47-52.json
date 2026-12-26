@@ -21,26 +21,8 @@
   "changedFiles": 1,
   "key": "2026-04-06T13-47-52.json",
   "path": "metadata-plugin-modernizer/scm-filter-branch-pr/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "Code Coverage": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": "success",
-    "Jenkins Security Scan": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "Tests / windows-21 / Build (windows-21)": "success",
-    "auto-merge-safe-deps / auto-merge": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "5f561246f2543064b08a270d558b53614481c276"
+  "defaultBranchLatestCommitSha": "28ad56016190d47a52a9a75b1e218ce58cab663f"
 }
