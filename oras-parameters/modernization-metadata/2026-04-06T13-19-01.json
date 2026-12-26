@@ -21,25 +21,8 @@
   "changedFiles": 1,
   "key": "2026-04-06T13-19-01.json",
   "path": "metadata-plugin-modernizer/oras-parameters/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "Code Coverage": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "auto-merge-safe-deps / auto-merge": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "51b175e3dbc9e38b4fe6cc55e8695cbea9a5220b"
+  "defaultBranchLatestCommitSha": "847805a82ddd845f366f7ca5dcc29035a798b437"
 }
