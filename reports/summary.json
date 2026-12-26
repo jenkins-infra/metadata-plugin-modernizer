@@ -1,5 +1,5 @@
 {
-  "generatedOn": "2026-12-15 18:46:39 UTC",
+  "generatedOn": "2026-12-26 04:57:26 UTC",
   "totalMigrations": 1504,
   "failedMigrations": 602,
   "successRate": 59.97,
@@ -41,15 +41,15 @@
       "failures": 1
     },
     {
+      "recipeId": "io.jenkins.tools.pluginmodernizer.MigrateToJava25",
+      "failures": 1
+    },
+    {
       "recipeId": "io.jenkins.tools.pluginmodernizer.SetupDependabot",
       "failures": 1
     },
     {
       "recipeId": "io.jenkins.tools.pluginmodernizer.AddCodeOwner",
-      "failures": 1
-    },
-    {
-      "recipeId": "io.jenkins.tools.pluginmodernizer.MigrateToJava25",
       "failures": 1
     }
   ],
@@ -292,12 +292,12 @@
   ],
   "pullRequestStats": {
     "total": 731,
-    "open": 100,
-    "closed": 45,
-    "merged": 586,
-    "openRate": 13.68,
-    "closedRate": 6.16,
-    "mergeRate": 80.16
+    "open": 66,
+    "closed": 47,
+    "merged": 618,
+    "openRate": 9.03,
+    "closedRate": 6.43,
+    "mergeRate": 84.54
   },
   "timeline": [
     {
