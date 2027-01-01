@@ -16,13 +16,33 @@
       "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
       "migrationStatus": "success",
       "pullRequestUrl": "https://github.com/jenkinsci/git-version-monitor-plugin/pull/66",
-      "pullRequestStatus": "open",
+      "pullRequestStatus": "merged",
       "dryRun": false,
       "additions": 2,
       "deletions": 2,
       "changedFiles": 1,
       "key": "2026-12-04T08-00-55.json",
       "path": "metadata-plugin-modernizer/git-version-monitor/modernization-metadata",
+      "checkRuns": {
+        "CPD": "success",
+        "CheckStyle": "success",
+        "Code Coverage": "success",
+        "ESLint": "success",
+        "Incrementals": "success",
+        "Java Compiler": "success",
+        "JavaDoc": "success",
+        "Jenkins": "success",
+        "Jenkins Security Scan": "success",
+        "Open Tasks Scanner": "success",
+        "PMD": "success",
+        "SpotBugs": "success",
+        "Tests / linux-25 / Build (linux-25)": "success",
+        "Tests / windows-21 / Build (windows-21)": "success",
+        "security-scan / scan": "success"
+      },
+      "checkRunsSummary": "success",
+      "defaultBranch": "main",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-12-04T08-00-55"
     },
     {
@@ -91,7 +111,7 @@
       },
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "41a99ea4093709fc6dd64c41eb50b6e6787728ed",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-06-28T14-49-53"
     },
     {
@@ -161,7 +181,7 @@
       },
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "41a99ea4093709fc6dd64c41eb50b6e6787728ed",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-05-23T16-34-15"
     },
     {
@@ -207,7 +227,7 @@
       },
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "41a99ea4093709fc6dd64c41eb50b6e6787728ed",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-04-18T09-53-21"
     },
     {
@@ -252,7 +272,7 @@
       },
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "41a99ea4093709fc6dd64c41eb50b6e6787728ed",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-04-06T13-04-25"
     },
     {
@@ -280,7 +300,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "41a99ea4093709fc6dd64c41eb50b6e6787728ed",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-01-24T14-23-21"
     },
     {
@@ -308,7 +328,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "41a99ea4093709fc6dd64c41eb50b6e6787728ed",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-01-14T12-01-24"
     },
     {
@@ -335,7 +355,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "41a99ea4093709fc6dd64c41eb50b6e6787728ed",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-01-14T10-59-30"
     },
     {
@@ -362,7 +382,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "41a99ea4093709fc6dd64c41eb50b6e6787728ed",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-01-11T08-40-34"
     },
     {
@@ -390,7 +410,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "41a99ea4093709fc6dd64c41eb50b6e6787728ed",
+      "defaultBranchLatestCommitSha": "aaf701790664dd23d095f8eeffbe1f3bff6359c7",
       "timestamp": "2026-01-11T07-56-40"
     }
   ]

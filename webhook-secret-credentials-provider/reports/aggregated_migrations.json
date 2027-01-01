@@ -16,13 +16,33 @@
       "migrationId": "io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion",
       "migrationStatus": "success",
       "pullRequestUrl": "https://github.com/jenkinsci/webhook-secret-credentials-provider-plugin/pull/41",
-      "pullRequestStatus": "open",
+      "pullRequestStatus": "merged",
       "dryRun": false,
       "additions": 2,
       "deletions": 2,
       "changedFiles": 1,
       "key": "2026-12-04T09-03-10.json",
       "path": "metadata-plugin-modernizer/webhook-secret-credentials-provider/modernization-metadata",
+      "checkRuns": {
+        "CPD": "success",
+        "CheckStyle": "success",
+        "Code Coverage": "success",
+        "ESLint": "success",
+        "Incrementals": "success",
+        "Java Compiler": "success",
+        "JavaDoc": "success",
+        "Jenkins": "success",
+        "Jenkins Security Scan": "success",
+        "Open Tasks Scanner": "success",
+        "PMD": "success",
+        "SpotBugs": "success",
+        "Tests / linux-25 / Build (linux-25)": "success",
+        "Tests / windows-21 / Build (windows-21)": "success",
+        "security-scan / scan": "success"
+      },
+      "checkRunsSummary": "success",
+      "defaultBranch": "main",
+      "defaultBranchLatestCommitSha": "c1e325f4d4e51234d5dbe6a6d5f731aef99395e1",
       "timestamp": "2026-12-04T09-03-10"
     },
     {
@@ -91,7 +111,7 @@
       },
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "246788c807b0fa1fde3a1d97b5f6d37ee8ca6ab8",
+      "defaultBranchLatestCommitSha": "c1e325f4d4e51234d5dbe6a6d5f731aef99395e1",
       "timestamp": "2026-06-28T15-39-43"
     },
     {
@@ -137,7 +157,7 @@
       },
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "246788c807b0fa1fde3a1d97b5f6d37ee8ca6ab8",
+      "defaultBranchLatestCommitSha": "c1e325f4d4e51234d5dbe6a6d5f731aef99395e1",
       "timestamp": "2026-06-06T17-08-45"
     },
     {
@@ -183,7 +203,7 @@
       },
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "246788c807b0fa1fde3a1d97b5f6d37ee8ca6ab8",
+      "defaultBranchLatestCommitSha": "c1e325f4d4e51234d5dbe6a6d5f731aef99395e1",
       "timestamp": "2026-04-18T10-46-01"
     },
     {
@@ -228,7 +248,7 @@
       },
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "246788c807b0fa1fde3a1d97b5f6d37ee8ca6ab8",
+      "defaultBranchLatestCommitSha": "c1e325f4d4e51234d5dbe6a6d5f731aef99395e1",
       "timestamp": "2026-04-06T13-54-07"
     }
   ]
