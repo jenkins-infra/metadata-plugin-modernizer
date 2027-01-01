@@ -15,7 +15,7 @@
   "migrationId": "io.jenkins.tools.pluginmodernizer.AddCodeOwner",
   "migrationStatus": "success",
   "pullRequestUrl": "https://github.com/jenkinsci/icescrum-plugin/pull/5",
-  "pullRequestStatus": "open",
+  "pullRequestStatus": "closed",
   "dryRun": false,
   "additions": 1,
   "deletions": 0,
