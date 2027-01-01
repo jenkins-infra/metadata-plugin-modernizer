@@ -1,6 +1,6 @@
 
 # Jenkins Plugin Modernizer Report
-Generated on: 2026-12-15 18:46:39 UTC
+Generated on: 2027-01-01 05:47:20 UTC
 
 ## Overview
 - **Total Migrations**: 1504
@@ -11,15 +11,15 @@ Generated on: 2026-12-15 18:46:39 UTC
 - io.jenkins.tools.pluginmodernizer.SetupJenkinsfile: 522 failures
 - io.jenkins.tools.pluginmodernizer.UpgradeNextMajorParentVersion: 32 failures
 - io.jenkins.tools.pluginmodernizer.UpgradeToRecommendCoreVersion: 26 failures
-- io.jenkins.tools.pluginmodernizer.MigrateCommonsLang2ToLang3AndCommonText: 5 failures
 - io.jenkins.tools.pluginmodernizer.MigrateToJUnit5: 5 failures
-- io.jenkins.tools.pluginmodernizer.BanObsoleteDependencyOverrides: 3 failures
+- io.jenkins.tools.pluginmodernizer.MigrateCommonsLang2ToLang3AndCommonText: 5 failures
 - io.jenkins.tools.pluginmodernizer.RemoveOldJavaVersionForModernJenkins: 3 failures
+- io.jenkins.tools.pluginmodernizer.BanObsoleteDependencyOverrides: 3 failures
 - io.jenkins.tools.pluginmodernizer.UpgradeToLatestJava11CoreVersion: 2 failures
+- io.jenkins.tools.pluginmodernizer.MigrateToJava25: 1 failures
 - io.jenkins.tools.pluginmodernizer.BanJavaxServletClasses: 1 failures
 - io.jenkins.tools.pluginmodernizer.SetupDependabot: 1 failures
 - io.jenkins.tools.pluginmodernizer.AddCodeOwner: 1 failures
-- io.jenkins.tools.pluginmodernizer.MigrateToJava25: 1 failures
 
 ## Plugins with Failed Migrations
 - [CustomHistory](../CustomHistory/reports/failed_migrations.csv)
@@ -263,9 +263,9 @@ Generated on: 2026-12-15 18:46:39 UTC
 | Status | Count | Percentage |
 |--------|-------|------------|
 | Total PRs | 731 | - |
-| Open PRs | 100 | 13.68% |
-| Closed PRs | 45 | 6.16% |
-| Merged PRs | 586 | 80.16% |
+| Open PRs | 66 | 9.03% |
+| Closed PRs | 47 | 6.43% |
+| Merged PRs | 618 | 84.54% |
 
 
 *Note: No. of Migrations != No. of PRs. A migration applied may trigger force push on already opened PR.*
