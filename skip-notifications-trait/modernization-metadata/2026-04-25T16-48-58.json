@@ -22,15 +22,8 @@
   "changedFiles": 1,
   "key": "2026-04-25T16-48-58.json",
   "path": "metadata-plugin-modernizer/skip-notifications-trait/modernization-metadata",
-  "checkRuns": {
-    "Incrementals": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "auto-merge-safe-deps / auto-merge": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "68720f046463f241146571256ef7144df0062cc9"
+  "defaultBranchLatestCommitSha": "3578fa9d764f09ccf16898b9815d6eb6b04427e7"
 }

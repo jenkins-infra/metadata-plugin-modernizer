@@ -22,24 +22,8 @@
   "changedFiles": 2,
   "key": "2026-03-20T11-23-06.json",
   "path": "metadata-plugin-modernizer/sqlserver-api/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": "success",
-    "Jenkins Security Scan": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "Tests / windows-21 / Build (windows-21)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "c6b7855fc658de714909082f923ca7d2145870fd"
+  "defaultBranchLatestCommitSha": "99accf906c03f99e056083c218bdcef2d358843e"
 }

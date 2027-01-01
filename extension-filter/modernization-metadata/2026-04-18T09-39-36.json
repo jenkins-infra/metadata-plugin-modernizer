@@ -22,25 +22,8 @@
   "changedFiles": 1,
   "key": "2026-04-18T09-39-36.json",
   "path": "metadata-plugin-modernizer/extension-filter/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": "success",
-    "Jenkins Security Scan": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "Tests / windows-21 / Build (windows-21)": "success",
-    "auto-merge-safe-deps / auto-merge": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "8412a7d8589aa59603c25cd897ef756c2275b0d4"
+  "defaultBranchLatestCommitSha": "97479417517bafaa99af79ef72a2d32d2baed86a"
 }
