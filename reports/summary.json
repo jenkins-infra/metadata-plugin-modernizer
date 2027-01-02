@@ -1,5 +1,5 @@
 {
-  "generatedOn": "2027-01-01 05:47:20 UTC",
+  "generatedOn": "2027-01-02 05:14:16 UTC",
   "totalMigrations": 1504,
   "failedMigrations": 602,
   "successRate": 59.97,
@@ -292,12 +292,12 @@
   ],
   "pullRequestStats": {
     "total": 731,
-    "open": 66,
-    "closed": 47,
-    "merged": 618,
-    "openRate": 9.03,
-    "closedRate": 6.43,
-    "mergeRate": 84.54
+    "open": 63,
+    "closed": 49,
+    "merged": 619,
+    "openRate": 8.62,
+    "closedRate": 6.7,
+    "mergeRate": 84.68
   },
   "timeline": [
     {
