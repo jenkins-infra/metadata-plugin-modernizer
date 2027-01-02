@@ -115,7 +115,7 @@
       },
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2026-06-06T16-59-32"
     },
     {
@@ -140,28 +140,10 @@
       "changedFiles": 1,
       "key": "2026-04-18T10-34-00.json",
       "path": "metadata-plugin-modernizer/postgresql-fingerprint-storage/modernization-metadata",
-      "checkRuns": {
-        "CPD": "success",
-        "CheckStyle": "success",
-        "Code Coverage": "success",
-        "ESLint": "success",
-        "Incrementals": "success",
-        "Java Compiler": "success",
-        "JavaDoc": "success",
-        "Jenkins": "success",
-        "Jenkins Security Scan": "success",
-        "Maven": "success",
-        "Open Tasks Scanner": "success",
-        "PMD": "success",
-        "SpotBugs": "success",
-        "Tests / linux-21 / Build (linux-21)": "success",
-        "Tests / linux-25 / Build (linux-25)": "success",
-        "auto-merge-safe-deps / auto-merge": "success",
-        "security-scan / scan": "success"
-      },
+      "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2026-04-18T10-34-00"
     },
     {
@@ -212,7 +194,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2026-01-24T14-53-13"
     },
     {
@@ -240,7 +222,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2026-01-14T12-40-34"
     },
     {
@@ -267,7 +249,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2026-01-14T11-50-40"
     },
     {
@@ -294,7 +276,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2026-01-11T08-48-06"
     },
     {
@@ -322,7 +304,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2026-01-10T20-39-00"
     },
     {
@@ -349,7 +331,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2026-01-04T09-48-46"
     },
     {
@@ -377,7 +359,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2026-01-03T19-45-20"
     },
     {
@@ -404,7 +386,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2025-10-31T15-45-45"
     },
     {
@@ -432,7 +414,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2025-08-09T10-16-15"
     },
     {
@@ -459,7 +441,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "4f6d895f20484bbcb6803b31f7a7e560012771ce",
+      "defaultBranchLatestCommitSha": "b9e79fadbcc6c10725734ac952c5101eed592eeb",
       "timestamp": "2025-07-27T11-06-51"
     }
   ]
