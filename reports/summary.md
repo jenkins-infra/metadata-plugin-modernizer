@@ -1,6 +1,6 @@
 
 # Jenkins Plugin Modernizer Report
-Generated on: 2027-01-01 05:47:20 UTC
+Generated on: 2027-01-02 05:14:16 UTC
 
 ## Overview
 - **Total Migrations**: 1504
@@ -263,9 +263,9 @@ Generated on: 2027-01-01 05:47:20 UTC
 | Status | Count | Percentage |
 |--------|-------|------------|
 | Total PRs | 731 | - |
-| Open PRs | 66 | 9.03% |
-| Closed PRs | 47 | 6.43% |
-| Merged PRs | 618 | 84.54% |
+| Open PRs | 63 | 8.62% |
+| Closed PRs | 49 | 6.70% |
+| Merged PRs | 619 | 84.68% |
 
 
 *Note: No. of Migrations != No. of PRs. A migration applied may trigger force push on already opened PR.*
