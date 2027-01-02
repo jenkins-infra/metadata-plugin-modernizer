@@ -141,28 +141,10 @@
       "changedFiles": 1,
       "key": "2026-04-06T13-12-08.json",
       "path": "metadata-plugin-modernizer/jobcacher/modernization-metadata",
-      "checkRuns": {
-        "CPD": "success",
-        "CheckStyle": "success",
-        "Code Coverage": "success",
-        "ESLint": "success",
-        "Incrementals": "success",
-        "Java Compiler": "success",
-        "JavaDoc": "success",
-        "Jenkins": "success",
-        "Jenkins Security Scan": "success",
-        "Maven": "success",
-        "Open Tasks Scanner": "success",
-        "PMD": "success",
-        "SpotBugs": "success",
-        "Tests / linux-21 / Build (linux-21)": "success",
-        "Tests / linux-25 / Build (linux-25)": "success",
-        "auto-merge-safe-deps / auto-merge": "success",
-        "security-scan / scan": "success"
-      },
+      "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2026-04-06T13-12-08"
     },
     {
@@ -190,7 +172,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2026-01-24T14-28-01"
     },
     {
@@ -218,7 +200,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2026-01-14T12-07-49"
     },
     {
@@ -245,7 +227,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2026-01-14T11-06-28"
     },
     {
@@ -273,7 +255,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2026-01-10T20-11-06"
     },
     {
@@ -300,7 +282,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2026-01-04T09-28-47"
     },
     {
@@ -328,7 +310,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2026-01-03T19-09-51"
     },
     {
@@ -355,7 +337,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2025-10-31T15-13-18"
     },
     {
@@ -383,7 +365,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2025-08-09T09-43-25"
     },
     {
@@ -410,7 +392,7 @@
       "checkRuns": {},
       "checkRunsSummary": "success",
       "defaultBranch": "main",
-      "defaultBranchLatestCommitSha": "ba9847c95710c896974962300ee9b51f7c659bbe",
+      "defaultBranchLatestCommitSha": "9e9b769cca9beef0d24e39648d6bb5f97664dce2",
       "timestamp": "2025-07-27T10-40-32"
     }
   ]
